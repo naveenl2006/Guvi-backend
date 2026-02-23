@@ -1,0 +1,8 @@
+{
+    "name": "guvi/registration-app",
+    "description": "Registration, Login & Profile App with PHP, MySQL, MongoDB, and Redis",
+    "require": {
+        "mongodb/mongodb": "^1.17",
+        "predis/predis": "^2.2"
+    }
+}
